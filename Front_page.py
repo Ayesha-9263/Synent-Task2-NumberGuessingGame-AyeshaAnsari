@@ -32,7 +32,7 @@ def launch_project():
 root = tk.Tk()
 root.title("Internship Project")
 root.geometry("800x500")
-root.configure(bg="#14e79a")
+root.configure(bg="#d8f807")
 
 # Heading
 heading = tk.Label(root, font=("Helvetica", 24, "bold"), fg="white", bg="#14e79a")
@@ -64,8 +64,6 @@ type_writer(company_label, "Company  →  Synent Technologies")
 
 mode_label = tk.Label(frame, font=("Arial", 12), fg="white", bg="#1e293b")
 mode_label.pack(pady=5)
-
-type_writer(mode_label, "Mode  →  GUI Based System")
 
 # Loading Bar
 canvas = tk.Canvas(root, width=300, height=20, bg="white")
